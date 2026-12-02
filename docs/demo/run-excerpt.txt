@@ -1,0 +1,11 @@
+[0.0] Master | INIT | INFO | KV 24개 생성, 시간 모델=전역 비용 누적
+[1.0] Master | HELLO | SUCCESS | Worker4 연결
+[2.0] Master | HELLO | SUCCESS | Worker2 연결
+[3.0] Master | HELLO | SUCCESS | Worker3 연결
+[4.0] Master | HELLO | SUCCESS | Worker1 연결
+[283.0] Master | STAT | INFO | Worker1 {"throughput": 7, "success_count": 7, "failure_count": 0, "average_waiting_time": 96.57142857142857, "p2p_event_count": 0, "reassignment_count": 1, "total_execution_time": 283.0}
+[283.0] Master | STAT | INFO | Worker2 {"throughput": 6, "success_count": 6, "failure_count": 1, "average_waiting_time": 97.57142857142857, "p2p_event_count": 0, "reassignment_count": 1, "total_execution_time": 283.0}
+[283.0] Master | STAT | INFO | Worker3 {"throughput": 5, "success_count": 5, "failure_count": 2, "average_waiting_time": 98.0, "p2p_event_count": 0, "reassignment_count": 1, "total_execution_time": 283.0}
+[283.0] Master | STAT | INFO | Worker4 {"throughput": 6, "success_count": 6, "failure_count": 1, "average_waiting_time": 88.57142857142857, "p2p_event_count": 0, "reassignment_count": 1, "total_execution_time": 283.0}
+[283.0] Master | STAT | INFO | {"success": 24, "fail": 4, "average_waiting_time": 95.17857142857143, "p2p_events": 0, "reassignments": 4, "work_completed_at": 271.0, "total_execution_time": 283.0}
+[283.0] Master | STOP | SUCCESS | 정상 종료
