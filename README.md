@@ -4,7 +4,7 @@
 
 후속 과제에서는 파일 전체를 한 서버에서 받는 대신 여러 Peer가 조각을 나눠 전송하고, 끊겼던 Peer가 Tracker에 다시 등록하는 흐름으로 확장했습니다. 아래 실행은 기본 브랜치의 분산 저장 과제입니다.
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Data_Communication@0d02c7b69153a3e4a2a61ee3ea594d1dd837b798/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="실제 로컬 실행 로그 발췌 · 작업자 4개, 저장 완료 24건, 재할당 4회"></a>
+<img src="docs/demo/walkthrough.gif" width="700" alt="실제 로컬 실행 로그 발췌 · 작업자 4개, 저장 완료 24건, 재할당 4회">
 
 [시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/Data_Communication@0d02c7b69153a3e4a2a61ee3ea594d1dd837b798/docs/demo/walkthrough.mp4) · 실제 로컬 실행 로그 발췌 · 작업자 4개, 저장 완료 24건, 재할당 4회
 
