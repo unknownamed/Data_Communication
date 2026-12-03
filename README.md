@@ -10,6 +10,19 @@
 
 [영상에 사용한 실행 로그](docs/demo/run-excerpt.txt)
 
+## 팀이 다룬 여섯 과제
+
+| 팀 과제 | 해결하려는 문제 |
+| --- | --- |
+| [1. 분산 저장](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW1/README.md) | 여러 Worker에 키·값 작업을 나누고 실패한 작업을 다시 배정합니다. 위 영상의 과제입니다. |
+| [2. 좌석 예매](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW2/README.md) | 여러 사용자가 동시에 좌석을 예약할 때 스레드 풀에서 요청을 처리합니다. |
+| [3. Worker Ring](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW3/Readme.txt) | Worker를 고리로 연결하고 참여자가 끊기는 상황을 다룹니다. |
+| [4. ASCII Evolution](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW4/README.md) | 여러 Worker가 문자 그림의 후보를 나눠 개선합니다. |
+| [5. 카드 대전 리그](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW5/README.md) | 열 명의 동시 대전에서 게임 상태와 통신 규약을 설계합니다. |
+| [6. Mini-Torrent](https://github.com/He6venly/Data_Communication/blob/22f1e0938a50eb4ffc43acfc12b6f7dfd30c0338/HW6/README.md) | Tracker가 참여자를 관리하고 Peer는 필요한 파일 조각을 서로 요청합니다. |
+
+이 포크의 기본 브랜치에서는 1번을 직접 실행할 수 있습니다. 로컬에서 Worker 네 개가 작업 24개를 완료했습니다. 2번은 Java 서버와 클라이언트 30개를 연결해 요청 3,000건의 응답을 확인했고, 3번은 Coordinator·Worker·Launcher 테스트를 실행했습니다. 4·5번의 공식 배포팩을 사용하는 사례는 재현하지 못했습니다. 6번은 팀 원본의 Peer·Tracker 테스트를 따로 실행했습니다. 공통 통신 테스트는 통과했고, 수업 배포 키트의 환경 파일이 필요한 사례는 재현하지 못했습니다.
+
 ## 두 과제에서 통신 방식이 어떻게 달라졌나요?
 
 | 과제 | 구현한 흐름 | 확인할 자료 |
