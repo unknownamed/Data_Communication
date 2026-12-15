@@ -2,7 +2,7 @@
 
 Master 한 대가 Key-Value 저장 작업을 만들어 TCP로 Worker 네 대에 나눠 주고, 실패한 작업은 다른 Worker에 다시 배정하는 Python 분산 시스템입니다. 한 Worker에 작업이 몰리면 Worker끼리 직접 연결해 대기 작업을 넘기는 P2P 통신까지 구현했습니다. 데이터통신 수업 1번 과제(HW1)이며, 이 저장소에는 그 코드가 들어 있습니다.
 
-<img src="docs/demo/walkthrough.gif" width="700" alt="Master 로그에 Worker 네 대가 차례로 접속하는 장면">
+<img src="docs/demo/walkthrough.gif" width="700" alt="Master를 실행하고 Worker 네 대를 접속시킨 뒤, 로그에서 접속·재할당과 최종 통계를 확인하는 시연">
 
 [시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/Data_Communication@0d02c7b69153a3e4a2a61ee3ea594d1dd837b798/docs/demo/walkthrough.mp4)
 
