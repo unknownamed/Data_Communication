@@ -4,7 +4,7 @@ Master 한 대가 Key-Value 저장 작업을 만들어 TCP로 Worker 네 대에 
 
 <img src="docs/demo/walkthrough.gif" width="700" alt="Master를 실행하고 Worker 네 대를 접속시킨 뒤, 로그에서 접속·재할당과 최종 통계를 확인하는 시연">
 
-[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/Data_Communication@0d02c7b69153a3e4a2a61ee3ea594d1dd837b798/docs/demo/walkthrough.mp4)
+[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/Data_Communication@d912869a1da6e398dba6b6415965d65d96e695e8/docs/demo/walkthrough.mp4)
 
 작업 24개로 줄여 한 컴퓨터(WSL Ubuntu, Python 3.14.4)에서 Master와 Worker 네 개를 실행했을 때의 Master 로그입니다. 24개가 모두 저장됐고, 실패한 시도 4번은 모두 다른 Worker에 재할당됐습니다.
 
